@@ -1,7 +1,7 @@
 # paraPropPython
 
 Authors:
-Alex Kyriacou - kyriacou@uni-wuppertal.de
+Alex Kyriacou - alexander.luke.kyriacou@ulb.be
 Steven Prohira
 Cade Sbrocco
 
@@ -29,8 +29,6 @@ These include:
 * shapely
 
 The recommendation is to create a Anaconda or Miniconda environment. You can download and install Miniconda via: https://docs.conda.io/en/latest/miniconda.html
-
-
 
 ## using paraPropSimple
 
